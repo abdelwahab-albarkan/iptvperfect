@@ -1,0 +1,1594 @@
+{
+  "metadata": {
+    "market": "Germany (DE)",
+    "location_code": 2276,
+    "language_code": "de",
+    "generated_at": "2026-12-17T15:56:25.034Z",
+    "data_provider": "DataForSEO API v3 (Labs + Google Ads + SERP Live)",
+    "budget_audit": {
+      "starting_balance_usd": 35.93344,
+      "ending_balance_usd": 35.2156,
+      "total_spent_usd": 0.71784,
+      "user_limit_usd": 2,
+      "under_limit": true
+    },
+    "total_unique_keywords_collected": 2823,
+    "clean_relevant_keywords_count": 1418,
+    "report_215_nonzero_count": 68
+  },
+  "pages_15_blueprint": [
+    {
+      "pageNumber": 1,
+      "slug": "/",
+      "pageRole": "Homepage / Main Germany IPTV & TV-Streaming Decision Hub",
+      "focusKeyword": "iptv deutschland",
+      "secondaryKeywords": [
+        "iptv",
+        "iptv vergleich",
+        "fernsehen über internet",
+        "internet fernsehen",
+        "tv streaming deutschland"
+      ],
+      "targetTitle": "IPTV Deutschland 2026: Legale Anbieter, Kosten & Vergleich",
+      "targetH1": "IPTV Deutschland 2026: Unabhängiger Anbieter- & Streaming-Vergleich",
+      "serpSource": "iptv deutschland",
+      "focusMetrics": {
+        "keyword": "iptv deutschland",
+        "sv": 2900,
+        "ads_sv": 2900,
+        "labs_sv": 2900,
+        "kd": 11,
+        "cpc": 1.75,
+        "intent": "commercial",
+        "avg_dr": 449
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "iptv",
+          "sv": 74000,
+          "ads_sv": 74000,
+          "labs_sv": 74000,
+          "kd": 19,
+          "cpc": 4.41,
+          "intent": "commercial",
+          "avg_dr": 542
+        },
+        {
+          "keyword": "iptv vergleich",
+          "sv": 110,
+          "ads_sv": 110,
+          "labs_sv": 110,
+          "kd": 3,
+          "cpc": null,
+          "intent": "commercial",
+          "avg_dr": 640
+        },
+        {
+          "keyword": "fernsehen über internet",
+          "sv": 6600,
+          "ads_sv": 6600,
+          "labs_sv": 6600,
+          "kd": 37,
+          "cpc": 2.99,
+          "intent": "informational",
+          "avg_dr": 511
+        },
+        {
+          "keyword": "internet fernsehen",
+          "sv": 3600,
+          "ads_sv": 3600,
+          "labs_sv": 3600,
+          "kd": 48,
+          "cpc": 3.62,
+          "intent": "informational",
+          "avg_dr": 443
+        },
+        {
+          "keyword": "tv streaming deutschland",
+          "sv": 40,
+          "ads_sv": 40,
+          "labs_sv": 40,
+          "kd": 100,
+          "cpc": 3.04,
+          "intent": "commercial",
+          "avg_dr": 533
+        }
+      ],
+      "combinedClusterMonthlySearches": 87250,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [],
+        "top5Titles": [
+          "#1: IPTV-Anbieter in Deutschland vergleichen",
+          "#2: German IPTV Anbieter & deutsche Sender - Varodatic",
+          "#3: Regionale IPTV-Anbieter | Übersicht",
+          "#4: IPTV Germany – IPTV Subscription, No Contract | GutIPTV",
+          "#5: IPTV kaufen in Deutschland: Sicher testen & Anbieter 2026"
+        ]
+      }
+    },
+    {
+      "pageNumber": 2,
+      "slug": "/iptv-anbieter/",
+      "pageRole": "Commercial Comparison Matrix of Legitimate German IPTV Providers",
+      "focusKeyword": "iptv anbieter",
+      "secondaryKeywords": [
+        "bester iptv anbieter",
+        "bester iptv anbieter deutschland",
+        "iptv-anbieter",
+        "tv streaming anbieter",
+        "fernsehen über internet anbieter",
+        "iptv anbieter deutschland"
+      ],
+      "targetTitle": "IPTV Anbieter Vergleich 2026: Die besten legalen Dienste",
+      "targetH1": "IPTV Anbieter in Deutschland im Vergleich (2026)",
+      "serpSource": "iptv anbieter",
+      "focusMetrics": {
+        "keyword": "iptv anbieter",
+        "sv": 9900,
+        "ads_sv": 9900,
+        "labs_sv": 9900,
+        "kd": 10,
+        "cpc": null,
+        "intent": "commercial",
+        "avg_dr": 471
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "bester iptv anbieter",
+          "sv": 880,
+          "ads_sv": 880,
+          "labs_sv": 880,
+          "kd": 0,
+          "cpc": null,
+          "intent": "commercial",
+          "avg_dr": 613
+        },
+        {
+          "keyword": "bester iptv anbieter deutschland",
+          "sv": 320,
+          "ads_sv": 320,
+          "labs_sv": 320,
+          "kd": 0,
+          "cpc": null,
+          "intent": "commercial",
+          "avg_dr": 587
+        },
+        {
+          "keyword": "iptv-anbieter",
+          "sv": 9900,
+          "ads_sv": null,
+          "labs_sv": 9900,
+          "kd": 11,
+          "cpc": null,
+          "intent": "commercial",
+          "avg_dr": 377
+        },
+        {
+          "keyword": "tv streaming anbieter",
+          "sv": 880,
+          "ads_sv": 880,
+          "labs_sv": 880,
+          "kd": 33,
+          "cpc": 4.31,
+          "intent": "commercial",
+          "avg_dr": 467
+        },
+        {
+          "keyword": "fernsehen über internet anbieter",
+          "sv": 1000,
+          "ads_sv": 1000,
+          "labs_sv": 1000,
+          "kd": 41,
+          "cpc": 4.08,
+          "intent": "commercial",
+          "avg_dr": 469
+        },
+        {
+          "keyword": "iptv anbieter deutschland",
+          "sv": 390,
+          "ads_sv": null,
+          "labs_sv": 390,
+          "kd": 22,
+          "cpc": null,
+          "intent": "commercial",
+          "avg_dr": 447
+        }
+      ],
+      "combinedClusterMonthlySearches": 23270,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [
+          "Welcher ist der beste IPTV-Anbieter?",
+          "Ist IPTV legal in Germany?",
+          "Welcher ist der beste deutsche IPTV-Anbieter?",
+          "Welche Anbieter von IPTV sind legal?"
+        ],
+        "top5Titles": [
+          "#1: Bester IPTV Anbieter",
+          "#2: IPTV kaufen: Die besten Anbieter in Deutschland 2026",
+          "#3: Die besten IPTV-Anbieter 2026 im Vergleich - Streamisly",
+          "#4: Germany IPTV: Die 7 besten Anbieter im großen Test",
+          "#5: IPTV Anbieter Deutsch - Bester IPTV-Anbieter in Deutschland!"
+        ]
+      }
+    },
+    {
+      "pageNumber": 3,
+      "slug": "/iptv-kaufen/",
+      "pageRole": "Transactional Legal Buying Guide (24m TCO vs Monthly Flex, No Traps)",
+      "focusKeyword": "iptv kaufen",
+      "secondaryKeywords": [
+        "iptv legal",
+        "legales iptv deutschland",
+        "iptv abo",
+        "iptv kosten",
+        "waipu tv start angebot",
+        "internet fernsehen vergleich"
+      ],
+      "targetTitle": "IPTV kaufen in Deutschland 2026: Seriöse Tarife & Preise",
+      "targetH1": "Legales IPTV kaufen: Tarife, 24-Monats-Kosten & Kauftipps",
+      "serpSource": "iptv kaufen",
+      "focusMetrics": {
+        "keyword": "iptv kaufen",
+        "sv": 9900,
+        "ads_sv": 9900,
+        "labs_sv": 9900,
+        "kd": 6,
+        "cpc": 1.45,
+        "intent": "transactional",
+        "avg_dr": 287
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "iptv legal",
+          "sv": 590,
+          "ads_sv": 590,
+          "labs_sv": 590,
+          "kd": 0,
+          "cpc": 1.89,
+          "intent": "commercial",
+          "avg_dr": 611
+        },
+        {
+          "keyword": "legales iptv deutschland",
+          "sv": 10,
+          "ads_sv": 10,
+          "labs_sv": null,
+          "kd": null,
+          "cpc": null,
+          "intent": null,
+          "avg_dr": null
+        },
+        {
+          "keyword": "iptv abo",
+          "sv": 720,
+          "ads_sv": 720,
+          "labs_sv": 720,
+          "kd": 6,
+          "cpc": null,
+          "intent": "commercial",
+          "avg_dr": 444
+        },
+        {
+          "keyword": "iptv kosten",
+          "sv": 210,
+          "ads_sv": 210,
+          "labs_sv": 210,
+          "kd": 7,
+          "cpc": null,
+          "intent": "commercial",
+          "avg_dr": 498
+        },
+        {
+          "keyword": "waipu tv start angebot",
+          "sv": 1000,
+          "ads_sv": 1000,
+          "labs_sv": 1000,
+          "kd": 8,
+          "cpc": 0.25,
+          "intent": "commercial",
+          "avg_dr": 505
+        },
+        {
+          "keyword": "internet fernsehen vergleich",
+          "sv": 210,
+          "ads_sv": 210,
+          "labs_sv": 210,
+          "kd": 9,
+          "cpc": 2.88,
+          "intent": "commercial",
+          "avg_dr": 503
+        }
+      ],
+      "combinedClusterMonthlySearches": 12640,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [],
+        "top5Titles": [
+          "#1: IPTV-Abonnement kaufen | 20.000+ Sender",
+          "#2: Parking Page",
+          "#3: IPTV kaufen – Alle Abonnements und Preise im Überblick",
+          "#4: Beste IPTV Anbieter in Deutschland | Service | Reise",
+          "#5: IPTV bestellen - so ordern Sie richtig .. ..."
+        ]
+      }
+    },
+    {
+      "pageNumber": 4,
+      "slug": "/iptv-test/",
+      "pageRole": "Independent Testing, Real Reviews & Free Trial Comparison",
+      "focusKeyword": "iptv test",
+      "secondaryKeywords": [
+        "iptv kostenlos testen",
+        "iptv erfahrungen",
+        "iptv test 24h",
+        "iptv deutschland erfahrungen",
+        "iptv probemonat"
+      ],
+      "targetTitle": "IPTV Test & Erfahrungen 2026: Latenz, Bildqualität & Gratis-Test",
+      "targetH1": "IPTV Test 2026: Anbieter im Praxischeck & kostenlos testen",
+      "serpSource": "iptv test",
+      "focusMetrics": {
+        "keyword": "iptv test",
+        "sv": 1900,
+        "ads_sv": 1900,
+        "labs_sv": 1900,
+        "kd": 0,
+        "cpc": 1.84,
+        "intent": "informational",
+        "avg_dr": 328
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "iptv kostenlos testen",
+          "sv": 320,
+          "ads_sv": 320,
+          "labs_sv": 320,
+          "kd": 0,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 121
+        },
+        {
+          "keyword": "iptv erfahrungen",
+          "sv": 110,
+          "ads_sv": 110,
+          "labs_sv": 110,
+          "kd": 0,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": null
+        },
+        {
+          "keyword": "iptv test 24h",
+          "sv": 880,
+          "ads_sv": null,
+          "labs_sv": 880,
+          "kd": 0,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 194
+        },
+        {
+          "keyword": "iptv deutschland erfahrungen",
+          "sv": 90,
+          "ads_sv": null,
+          "labs_sv": 90,
+          "kd": 0,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 668
+        },
+        {
+          "keyword": "iptv probemonat",
+          "sv": 20,
+          "ads_sv": null,
+          "labs_sv": 20,
+          "kd": null,
+          "cpc": null,
+          "intent": "commercial",
+          "avg_dr": null
+        }
+      ],
+      "combinedClusterMonthlySearches": 3320,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [],
+        "top5Titles": [
+          "#1: Iptv Test — Kompletter Ratgeber 2026 | IptvKaufenHD",
+          "#2: IMTEST prüft IPTV-Dienste: So funktioniert der Test",
+          "#3: IPTV kostenlos testen 2026 – Jetzt 24h Gratis-Test sichern",
+          "#4: Kostenloser IPTV-Test | OraTv Deutschland",
+          "#5: IPTV Test kostenlos – vor dem Kauf testen"
+        ]
+      }
+    },
+    {
+      "pageNumber": 5,
+      "slug": "/was-ist-iptv/",
+      "pageRole": "Foundational Guide: How IPTV Works vs Cable/Sat/OTT & Bandwidth Needs",
+      "focusKeyword": "was ist iptv",
+      "secondaryKeywords": [
+        "iptv streaming",
+        "internet fernsehen",
+        "fernsehen über internet",
+        "welche bandbreite für 4k streaming",
+        "iptv in germany"
+      ],
+      "targetTitle": "Was ist IPTV? Funktion, Voraussetzungen & Bandbreite einfach erklärt",
+      "targetH1": "Was ist IPTV? Alles über Internet-Fernsehen in Deutschland",
+      "serpSource": "was ist iptv",
+      "focusMetrics": {
+        "keyword": "was ist iptv",
+        "sv": 2400,
+        "ads_sv": 2400,
+        "labs_sv": 2400,
+        "kd": 10,
+        "cpc": null,
+        "intent": "informational",
+        "avg_dr": 494
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "iptv streaming",
+          "sv": 1600,
+          "ads_sv": null,
+          "labs_sv": 1600,
+          "kd": 11,
+          "cpc": null,
+          "intent": "commercial",
+          "avg_dr": 553
+        },
+        {
+          "keyword": "internet fernsehen",
+          "sv": 3600,
+          "ads_sv": 3600,
+          "labs_sv": 3600,
+          "kd": 48,
+          "cpc": 3.62,
+          "intent": "informational",
+          "avg_dr": 443
+        },
+        {
+          "keyword": "fernsehen über internet",
+          "sv": 6600,
+          "ads_sv": 6600,
+          "labs_sv": 6600,
+          "kd": 37,
+          "cpc": 2.99,
+          "intent": "informational",
+          "avg_dr": 511
+        },
+        {
+          "keyword": "welche bandbreite für 4k streaming",
+          "sv": 30,
+          "ads_sv": 30,
+          "labs_sv": 30,
+          "kd": null,
+          "cpc": 1.19,
+          "intent": "informational",
+          "avg_dr": null
+        },
+        {
+          "keyword": "iptv in germany",
+          "sv": 4400,
+          "ads_sv": null,
+          "labs_sv": 4400,
+          "kd": 3,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 449
+        }
+      ],
+      "combinedClusterMonthlySearches": 18630,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [
+          "Ist IPTV legal in Germany?",
+          "Wie viel kostet IPTV im Monat?",
+          "Was brauche ich, um IPTV zu empfangen?",
+          "Was passiert, wenn man IPTV hat?"
+        ],
+        "top5Titles": [
+          "#1: What is IPTV? A Complete Guide to IPTV",
+          "#2: Was ist IPTV auf meinem Fernseher?",
+          "#3: IPTV: Die Zukunft des digitalen Fernsehens? Warum sich ...",
+          "#4: Glossar",
+          "#5: IPTV Internet Protocol TeleVision by BLANKOM"
+        ]
+      }
+    },
+    {
+      "pageNumber": 6,
+      "slug": "/iptv-legal-illegal/",
+      "pageRole": "Legal Compliance & Anti-Piracy Education (§ 97 UrhG, M3U, Penalties)",
+      "focusKeyword": "iptv illegal",
+      "secondaryKeywords": [
+        "iptv strafe",
+        "iptv legal",
+        "ist iptv legal",
+        "ist iptv legal in deutschland",
+        "iptv illegal erwischt",
+        "iptv razzia",
+        "m3u iptv"
+      ],
+      "targetTitle": "Legales vs. illegales IPTV in Deutschland: Strafen, Urteile & Schutz",
+      "targetH1": "Illegales IPTV & Strafen (§ 97 UrhG): So erkennen Sie legale Anbieter",
+      "serpSource": "iptv illegal",
+      "focusMetrics": {
+        "keyword": "iptv illegal",
+        "sv": 3600,
+        "ads_sv": null,
+        "labs_sv": 3600,
+        "kd": 0,
+        "cpc": null,
+        "intent": "informational",
+        "avg_dr": 608
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "iptv strafe",
+          "sv": 1300,
+          "ads_sv": 1300,
+          "labs_sv": 1300,
+          "kd": 0,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 500
+        },
+        {
+          "keyword": "iptv legal",
+          "sv": 590,
+          "ads_sv": 590,
+          "labs_sv": 590,
+          "kd": 0,
+          "cpc": 1.89,
+          "intent": "commercial",
+          "avg_dr": 611
+        },
+        {
+          "keyword": "ist iptv legal",
+          "sv": 320,
+          "ads_sv": 320,
+          "labs_sv": 320,
+          "kd": 0,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 494
+        },
+        {
+          "keyword": "ist iptv legal in deutschland",
+          "sv": 10,
+          "ads_sv": 10,
+          "labs_sv": 10,
+          "kd": 9,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 456
+        },
+        {
+          "keyword": "iptv illegal erwischt",
+          "sv": 720,
+          "ads_sv": null,
+          "labs_sv": 720,
+          "kd": 0,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 588
+        },
+        {
+          "keyword": "iptv razzia",
+          "sv": 320,
+          "ads_sv": null,
+          "labs_sv": 320,
+          "kd": 0,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 514
+        },
+        {
+          "keyword": "m3u iptv",
+          "sv": 2400,
+          "ads_sv": null,
+          "labs_sv": 2400,
+          "kd": 9,
+          "cpc": 0.62,
+          "intent": "commercial",
+          "avg_dr": 469
+        }
+      ],
+      "combinedClusterMonthlySearches": 9260,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [
+          "Ist IPTV in Deutschland strafbar?",
+          "Ist IPTV illegal in Germany?",
+          "Wie viel kostet IPTV pro Monat?",
+          "Wird IPTV verfolgt?"
+        ],
+        "top5Titles": [
+          "#1: https://sc.tarnkappe.info/14e4ac",
+          "#2: IPTV66-Betreiber verhaftet: Millionen-Geschäft mit Piraten- ...",
+          "#3: Schützen Sie sich selbst: Wie Sie legale IPTV-Dienste erkennen",
+          "#4: 10.000 Euro Strafe pro Tag: Sturer IPTV-Verkäufer hört ...",
+          "#5: Penalty Shock for Illegal IPTV Users in Germany"
+        ]
+      }
+    },
+    {
+      "pageNumber": 7,
+      "slug": "/iptv-kostenlos/",
+      "pageRole": "Free Legal Live TV, AVoD & FAST Channels Guide (Joyn, Zattoo Free, Pluto TV)",
+      "focusKeyword": "iptv kostenlos",
+      "secondaryKeywords": [
+        "kostenlos fernsehen über internet",
+        "kostenlos fernsehen",
+        "joyn kosten",
+        "joyn kostenlos ohne anmeldung",
+        "zdf mediathek livestream",
+        "pluto tv senderliste deutschland"
+      ],
+      "targetTitle": "IPTV kostenlos 2026: Gratis Live-TV-Apps & FAST-Channels legal",
+      "targetH1": "IPTV kostenlos & legal: Die besten Gratis-TV-Streams in Deutschland",
+      "serpSource": "iptv kostenlos",
+      "focusMetrics": {
+        "keyword": "iptv kostenlos",
+        "sv": 2400,
+        "ads_sv": 2400,
+        "labs_sv": 2400,
+        "kd": 0,
+        "cpc": null,
+        "intent": "commercial",
+        "avg_dr": 618
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "kostenlos fernsehen über internet",
+          "sv": 2900,
+          "ads_sv": 2900,
+          "labs_sv": 2900,
+          "kd": 17,
+          "cpc": 1.91,
+          "intent": "informational",
+          "avg_dr": 589
+        },
+        {
+          "keyword": "kostenlos fernsehen",
+          "sv": 27100,
+          "ads_sv": null,
+          "labs_sv": 27100,
+          "kd": 30,
+          "cpc": 0.75,
+          "intent": "informational",
+          "avg_dr": 594
+        },
+        {
+          "keyword": "joyn kosten",
+          "sv": 18100,
+          "ads_sv": null,
+          "labs_sv": 18100,
+          "kd": 39,
+          "cpc": 0.39,
+          "intent": "informational",
+          "avg_dr": 526
+        },
+        {
+          "keyword": "joyn kostenlos ohne anmeldung",
+          "sv": 880,
+          "ads_sv": 880,
+          "labs_sv": 880,
+          "kd": 71,
+          "cpc": 0.22,
+          "intent": "informational",
+          "avg_dr": 607
+        },
+        {
+          "keyword": "zdf mediathek livestream",
+          "sv": 4400,
+          "ads_sv": 4400,
+          "labs_sv": 4400,
+          "kd": 62,
+          "cpc": 0.03,
+          "intent": "navigational",
+          "avg_dr": 643
+        },
+        {
+          "keyword": "pluto tv senderliste deutschland",
+          "sv": 40,
+          "ads_sv": 40,
+          "labs_sv": 40,
+          "kd": null,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": null
+        }
+      ],
+      "combinedClusterMonthlySearches": 55820,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [
+          "Ist IPTV in Deutschland strafbar?",
+          "Wie viel kostet IPTV monatlich?",
+          "Welche IPTV App ist gratis?",
+          "Wo finde ich kostenlose IPTV-Listen?"
+        ],
+        "top5Titles": [
+          "#1: IPTV Player - Smart Live TV – Apps bei ...",
+          "#2: Tausende TV-Sender kostenlos: Legale IPTV-Playlist ...",
+          "#3: Legales IPTV: Fernsehen ohne Risiko",
+          "#4: IPTV kostenlos? Gratis IPTV-Anbieter & Möglichkeiten",
+          "#5: Suchergebnis Auf Amazon.de Für: Kostenlos Iptv"
+        ]
+      }
+    },
+    {
+      "pageNumber": 8,
+      "slug": "/fernsehen-ohne-kabel/",
+      "pageRole": "Cord-Cutting & Nebenkostenprivileg Switching Hub",
+      "focusKeyword": "fernsehen ohne kabel",
+      "secondaryKeywords": [
+        "kabelfernsehen alternative",
+        "nebenkostenprivileg",
+        "fernsehen ohne kabelanschluss",
+        "vodafone kabel tv kündigen",
+        "fernsehen ohne satellitenschüssel",
+        "fernsehen im schlafzimmer ohne anschluss"
+      ],
+      "targetTitle": "Fernsehen ohne Kabel 2026: Beste Kabel-TV Alternativen & Tipps",
+      "targetH1": "Fernsehen ohne Kabelanschluss: Nebenkostenprivileg & beste Alternativen",
+      "serpSource": "fernsehen ohne kabel",
+      "focusMetrics": {
+        "keyword": "fernsehen ohne kabel",
+        "sv": 1000,
+        "ads_sv": 1000,
+        "labs_sv": 1000,
+        "kd": 0,
+        "cpc": 1.29,
+        "intent": "informational",
+        "avg_dr": 599
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "kabelfernsehen alternative",
+          "sv": 320,
+          "ads_sv": 320,
+          "labs_sv": 320,
+          "kd": 0,
+          "cpc": 1.86,
+          "intent": "commercial",
+          "avg_dr": 515
+        },
+        {
+          "keyword": "nebenkostenprivileg",
+          "sv": 720,
+          "ads_sv": 720,
+          "labs_sv": 720,
+          "kd": 20,
+          "cpc": 2.11,
+          "intent": "informational",
+          "avg_dr": 531
+        },
+        {
+          "keyword": "fernsehen ohne kabelanschluss",
+          "sv": 320,
+          "ads_sv": 320,
+          "labs_sv": 320,
+          "kd": 0,
+          "cpc": 1.81,
+          "intent": "informational",
+          "avg_dr": 575
+        },
+        {
+          "keyword": "vodafone kabel tv kündigen",
+          "sv": 320,
+          "ads_sv": 320,
+          "labs_sv": 320,
+          "kd": 1,
+          "cpc": 0.71,
+          "intent": "navigational",
+          "avg_dr": 487
+        },
+        {
+          "keyword": "fernsehen ohne satellitenschüssel",
+          "sv": 210,
+          "ads_sv": 210,
+          "labs_sv": 210,
+          "kd": 0,
+          "cpc": 1.47,
+          "intent": "informational",
+          "avg_dr": 551
+        },
+        {
+          "keyword": "fernsehen im schlafzimmer ohne anschluss",
+          "sv": 50,
+          "ads_sv": 50,
+          "labs_sv": 50,
+          "kd": 0,
+          "cpc": 0.76,
+          "intent": "informational",
+          "avg_dr": 477
+        }
+      ],
+      "combinedClusterMonthlySearches": 2940,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [
+          "Kann ich über WLAN kostenlos Fernsehen?",
+          "Wie kann ich ohne Kabelanschluss im Zimmer Fernsehen?",
+          "Was ist der beste Ersatz für Kabelfernsehen?",
+          "Wie kann ich Fernsehen, ohne Kabel und ohne Satellit?"
+        ],
+        "top5Titles": [
+          "#1: TV-Pakete ohne Telekom Internet",
+          "#2: Watch Cable TV directly without extra equipment - Here's how!",
+          "#3: Fernsehen ohne Internet und Anschluss? (Technik, TV)",
+          "#4: Kabelfernsehen: Was ist das und wie funktioniert es?",
+          "#5: Wie kann ich ohne Antennenkabel fernsehen?"
+        ]
+      }
+    },
+    {
+      "pageNumber": 9,
+      "slug": "/waipu-tv-erfahrungen/",
+      "pageRole": "Deep-Dive Review: waipu.tv Tariffs, Stick, Bundles & 24m TCO",
+      "focusKeyword": "waipu tv erfahrungen",
+      "secondaryKeywords": [
+        "waipu tv angebote",
+        "waipu tv stick",
+        "waipu tv kosten",
+        "waipu tv start angebot",
+        "waipu.tv perfect plus kosten",
+        "waipu tv im ausland schauen"
+      ],
+      "targetTitle": "waipu.tv Erfahrungen & Test 2026: Kosten, Sender & Stick im Check",
+      "targetH1": "waipu.tv Erfahrungen 2026: Tarife, 4K Stick & echte Kosten",
+      "serpSource": "waipu tv erfahrungen",
+      "focusMetrics": {
+        "keyword": "waipu tv erfahrungen",
+        "sv": 2900,
+        "ads_sv": 2900,
+        "labs_sv": 2900,
+        "kd": 0,
+        "cpc": 2.25,
+        "intent": "informational",
+        "avg_dr": 535
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "waipu tv angebote",
+          "sv": 60500,
+          "ads_sv": 60500,
+          "labs_sv": 60500,
+          "kd": 23,
+          "cpc": 0.4,
+          "intent": "commercial",
+          "avg_dr": 470
+        },
+        {
+          "keyword": "waipu tv stick",
+          "sv": 33100,
+          "ads_sv": 33100,
+          "labs_sv": 33100,
+          "kd": 10,
+          "cpc": 0.24,
+          "intent": "transactional",
+          "avg_dr": 540
+        },
+        {
+          "keyword": "waipu tv kosten",
+          "sv": 18100,
+          "ads_sv": 18100,
+          "labs_sv": 18100,
+          "kd": 18,
+          "cpc": 0.48,
+          "intent": "commercial",
+          "avg_dr": 433
+        },
+        {
+          "keyword": "waipu tv start angebot",
+          "sv": 1000,
+          "ads_sv": 1000,
+          "labs_sv": 1000,
+          "kd": 8,
+          "cpc": 0.25,
+          "intent": "commercial",
+          "avg_dr": 505
+        },
+        {
+          "keyword": "waipu.tv perfect plus kosten",
+          "sv": null,
+          "kd": null,
+          "cpc": null,
+          "intent": null
+        },
+        {
+          "keyword": "waipu tv im ausland schauen",
+          "sv": 30,
+          "ads_sv": 30,
+          "labs_sv": 30,
+          "kd": null,
+          "cpc": null,
+          "intent": "navigational",
+          "avg_dr": null
+        }
+      ],
+      "combinedClusterMonthlySearches": 115630,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [
+          "Welche Nachteile hat waipu?",
+          "Was ist besser, Magenta oder waipu?",
+          "Für wen ist waipu.tv geeignet?",
+          "Was ist besser, Prime oder waipu?"
+        ],
+        "top5Titles": [
+          "#1: Erfahrungen mit waipu.TV - Seite 10",
+          "#2: waipu.tv Test & Erfahrungen 2026: Pakete, Sender & ...",
+          "#3: Waipu.tv Perfekt Plus inkl. 1 Jahr HBO MAX für 6,99€ Pro ...",
+          "#4: Streaming-Stick: Waipu.tv-Stick fürs Internetfernsehen im Test",
+          "#5: Top 10: TV-Stick vs. TV-Box im Test – Waipu TV vor Fire ..."
+        ]
+      }
+    },
+    {
+      "pageNumber": 10,
+      "slug": "/magentatv-zattoo-vergleich/",
+      "pageRole": "OTT vs Telco IPTV Showdown: MagentaTV (without Telekom) vs Zattoo vs HD+",
+      "focusKeyword": "magenta tv ohne telekom",
+      "secondaryKeywords": [
+        "magenta tv kosten",
+        "magenta tv angebote",
+        "magenta tv test",
+        "zattoo erfahrungen",
+        "zattoo kosten",
+        "waipu.tv vs zattoo",
+        "hd plus"
+      ],
+      "targetTitle": "MagentaTV ohne Telekom vs. Zattoo & HD+ 2026: Preise & Vergleich",
+      "targetH1": "MagentaTV ohne Telekom, Zattoo & HD+ IP im direkten Vergleich",
+      "serpSource": "magenta tv ohne telekom",
+      "focusMetrics": {
+        "keyword": "magenta tv ohne telekom",
+        "sv": 1600,
+        "ads_sv": 1600,
+        "labs_sv": null,
+        "kd": null,
+        "cpc": 1.86,
+        "intent": null,
+        "avg_dr": null
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "magenta tv kosten",
+          "sv": 49500,
+          "ads_sv": 49500,
+          "labs_sv": null,
+          "kd": null,
+          "cpc": 2.11,
+          "intent": null,
+          "avg_dr": null
+        },
+        {
+          "keyword": "magenta tv angebote",
+          "sv": 27100,
+          "ads_sv": 27100,
+          "labs_sv": 27100,
+          "kd": 28,
+          "cpc": 1.04,
+          "intent": "commercial",
+          "avg_dr": 434
+        },
+        {
+          "keyword": "magenta tv test",
+          "sv": 2400,
+          "ads_sv": null,
+          "labs_sv": 2400,
+          "kd": 12,
+          "cpc": 6.62,
+          "intent": "informational",
+          "avg_dr": 437
+        },
+        {
+          "keyword": "zattoo erfahrungen",
+          "sv": 210,
+          "ads_sv": 210,
+          "labs_sv": 210,
+          "kd": 4,
+          "cpc": 1.6,
+          "intent": "informational",
+          "avg_dr": 456
+        },
+        {
+          "keyword": "zattoo kosten",
+          "sv": 2400,
+          "ads_sv": 2400,
+          "labs_sv": null,
+          "kd": null,
+          "cpc": 1.53,
+          "intent": null,
+          "avg_dr": null
+        },
+        {
+          "keyword": "waipu.tv vs zattoo",
+          "sv": null,
+          "kd": null,
+          "cpc": null,
+          "intent": null
+        },
+        {
+          "keyword": "hd plus",
+          "sv": 49500,
+          "ads_sv": null,
+          "labs_sv": 49500,
+          "kd": 17,
+          "cpc": 0.67,
+          "intent": "informational",
+          "avg_dr": 596
+        }
+      ],
+      "combinedClusterMonthlySearches": 132710,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [
+          "Was kostet MagentaTV ohne Telekom Vertrag?",
+          "Kann ich MagentaTV mit einem anderen Internetanbieter nutzen?",
+          "Kann ich MagentaTV auch ohne Festnetzanschluss nutzen?",
+          "Hat man als Telekom-Kunde automatisch MagentaTV?"
+        ],
+        "top5Titles": [
+          "#1: MagentaTV bequem auf verschiedenen Geräten streamen",
+          "#2: ‎MagentaTV unabhängig vom Internetanbieter",
+          "#3: MagentaTV: attraktive Alternative zum Kabelanschluss",
+          "#4: MagentaTV – Mehr als nur „Fernsehen“",
+          "#5: Можно ли использовать MagentaTV без подключения к ..."
+        ]
+      }
+    },
+    {
+      "pageNumber": 11,
+      "slug": "/iptv-app-player/",
+      "pageRole": "IPTV Apps & Legal Player Guide (Smarters Pro, TiviMate, M3U & Official Apps)",
+      "focusKeyword": "iptv smarters pro",
+      "secondaryKeywords": [
+        "iptv app",
+        "iptv player",
+        "tivimate",
+        "ibo player",
+        "m3u playlist",
+        "iptv apps",
+        "set iptv"
+      ],
+      "targetTitle": "IPTV App & Player Guide 2026: Smarters Pro, TiviMate & legale Apps",
+      "targetH1": "Beste IPTV Apps & Player 2026: Smarters Pro, TiviMate & Sicherheit",
+      "serpSource": "iptv smarters pro",
+      "focusMetrics": {
+        "keyword": "iptv smarters pro",
+        "sv": 22200,
+        "ads_sv": 18100,
+        "labs_sv": 22200,
+        "kd": 0,
+        "cpc": 0.52,
+        "intent": "transactional",
+        "avg_dr": 664
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "iptv app",
+          "sv": 3600,
+          "ads_sv": 3600,
+          "labs_sv": 3600,
+          "kd": 0,
+          "cpc": null,
+          "intent": "transactional",
+          "avg_dr": 676
+        },
+        {
+          "keyword": "iptv player",
+          "sv": 3600,
+          "ads_sv": 4400,
+          "labs_sv": 3600,
+          "kd": 2,
+          "cpc": 1.78,
+          "intent": "transactional",
+          "avg_dr": 655
+        },
+        {
+          "keyword": "tivimate",
+          "sv": 14800,
+          "ads_sv": 14800,
+          "labs_sv": 14800,
+          "kd": 4,
+          "cpc": 2.05,
+          "intent": "informational",
+          "avg_dr": 484
+        },
+        {
+          "keyword": "ibo player",
+          "sv": 22200,
+          "ads_sv": 22200,
+          "labs_sv": 22200,
+          "kd": 26,
+          "cpc": 1.25,
+          "intent": "transactional",
+          "avg_dr": 528
+        },
+        {
+          "keyword": "m3u playlist",
+          "sv": 1600,
+          "ads_sv": 1600,
+          "labs_sv": 1600,
+          "kd": 1,
+          "cpc": 1.7,
+          "intent": "informational",
+          "avg_dr": null
+        },
+        {
+          "keyword": "iptv apps",
+          "sv": 3600,
+          "ads_sv": null,
+          "labs_sv": 3600,
+          "kd": 0,
+          "cpc": null,
+          "intent": "commercial",
+          "avg_dr": 678
+        },
+        {
+          "keyword": "set iptv",
+          "sv": 2400,
+          "ads_sv": null,
+          "labs_sv": 2400,
+          "kd": 0,
+          "cpc": 2.6,
+          "intent": "transactional",
+          "avg_dr": 385
+        }
+      ],
+      "combinedClusterMonthlySearches": 74000,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [
+          "Ist IPTV legal in Germany?",
+          "Wie aktiviere ich IPTV Smarters Pro?",
+          "Wie viel kostet IPTV?",
+          "Wie gut ist IPTV Smarters Pro?"
+        ],
+        "top5Titles": [
+          "#1: Smarters Pro IPTV für Android - Download",
+          "#2: Smarters IPTV Player Pro APK für Android - Download",
+          "#3: IPTV Pro - Smart Media Player APK für Android - Download",
+          "#4: https://iptv-smarters-pro-player.com/",
+          "#5: Laden Sie IPTV SMARTERS PRO ANDROID 2.2.2 APK ..."
+        ]
+      }
+    },
+    {
+      "pageNumber": 12,
+      "slug": "/iptv-fire-tv-stick/",
+      "pageRole": "Amazon Fire TV Stick & Vega OS 2026 IPTV Setup & App Compatibility",
+      "focusKeyword": "iptv fire tv stick",
+      "secondaryKeywords": [
+        "fire tv stick iptv",
+        "iptv stick",
+        "iptv für fire tv stick",
+        "fire tv stick",
+        "waipu tv auf fire tv stick installieren",
+        "fire tv stick update"
+      ],
+      "targetTitle": "IPTV auf Fire TV Stick 2026: Einrichtung, Apps & Vega-OS-Check",
+      "targetH1": "IPTV auf dem Fire TV Stick einrichten: Schritt-für-Schritt (2026)",
+      "serpSource": "iptv fire tv stick",
+      "focusMetrics": {
+        "keyword": "iptv fire tv stick",
+        "sv": 1000,
+        "ads_sv": 1000,
+        "labs_sv": 1000,
+        "kd": 0,
+        "cpc": null,
+        "intent": "transactional",
+        "avg_dr": 601
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "fire tv stick iptv",
+          "sv": 1000,
+          "ads_sv": null,
+          "labs_sv": 1000,
+          "kd": 0,
+          "cpc": null,
+          "intent": "transactional",
+          "avg_dr": 581
+        },
+        {
+          "keyword": "iptv stick",
+          "sv": 880,
+          "ads_sv": 880,
+          "labs_sv": 880,
+          "kd": 0,
+          "cpc": null,
+          "intent": "transactional",
+          "avg_dr": 576
+        },
+        {
+          "keyword": "iptv für fire tv stick",
+          "sv": 110,
+          "ads_sv": 110,
+          "labs_sv": 110,
+          "kd": 1,
+          "cpc": null,
+          "intent": "transactional",
+          "avg_dr": 601
+        },
+        {
+          "keyword": "fire tv stick",
+          "sv": 60500,
+          "ads_sv": null,
+          "labs_sv": 60500,
+          "kd": 47,
+          "cpc": 0.33,
+          "intent": "transactional",
+          "avg_dr": 614
+        },
+        {
+          "keyword": "waipu tv auf fire tv stick installieren",
+          "sv": 40,
+          "ads_sv": 40,
+          "labs_sv": 40,
+          "kd": 0,
+          "cpc": null,
+          "intent": "transactional",
+          "avg_dr": 437
+        },
+        {
+          "keyword": "fire tv stick update",
+          "sv": 1900,
+          "ads_sv": null,
+          "labs_sv": 1900,
+          "kd": 0,
+          "cpc": 0.11,
+          "intent": "informational",
+          "avg_dr": 734
+        }
+      ],
+      "combinedClusterMonthlySearches": 65430,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [
+          "Wie installiert man IPTV auf Fire TV Stick?",
+          "Wie hoch ist die Strafe bei IPTV?",
+          "Welcher Amazon Fire TV Stick für IPTV?",
+          "Welches IPTV-App ist das beste?"
+        ],
+        "top5Titles": [
+          "#1: IPTV Fire TV Stick 2026: Beste Installation & Tipps - dachiptv",
+          "#2: IPTV auf Fire TV Stick installieren – komplette Anleitung",
+          "#3: IPTV auf Fire TV Stick einrichten - Glotzzeit",
+          "#4: IPTV auf dem Amazon Fire TV Stick einrichten | Premium Media",
+          "#5: IPTV auf dem Fire TV Stick einrichten: Schritt für Schritt in 5 ..."
+        ]
+      }
+    },
+    {
+      "pageNumber": 13,
+      "slug": "/iptv-samsung-smart-tv/",
+      "pageRole": "Smart TV Setup Guide (Samsung Tizen, LG webOS & Smart IPTV Alternatives)",
+      "focusKeyword": "smart iptv",
+      "secondaryKeywords": [
+        "iptv samsung tv",
+        "samsung tv plus",
+        "lg tv",
+        "zattoo app samsung smart tv",
+        "smart tv 55 zoll"
+      ],
+      "targetTitle": "IPTV auf Samsung & LG Smart TV 2026: Smart IPTV & offizielle Apps",
+      "targetH1": "Smart IPTV & Live-TV Apps auf Samsung Tizen und LG webOS einrichten",
+      "serpSource": "smart iptv",
+      "focusMetrics": {
+        "keyword": "smart iptv",
+        "sv": 14800,
+        "ads_sv": 14800,
+        "labs_sv": 14800,
+        "kd": 0,
+        "cpc": 2.58,
+        "intent": "transactional",
+        "avg_dr": 575
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "iptv samsung tv",
+          "sv": 140,
+          "ads_sv": 140,
+          "labs_sv": 140,
+          "kd": 0,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 441
+        },
+        {
+          "keyword": "samsung tv plus",
+          "sv": 8100,
+          "ads_sv": null,
+          "labs_sv": 8100,
+          "kd": 16,
+          "cpc": 1.68,
+          "intent": "transactional",
+          "avg_dr": 674
+        },
+        {
+          "keyword": "lg tv",
+          "sv": 6600,
+          "ads_sv": null,
+          "labs_sv": 6600,
+          "kd": 14,
+          "cpc": 0.79,
+          "intent": "transactional",
+          "avg_dr": 568
+        },
+        {
+          "keyword": "zattoo app samsung smart tv",
+          "sv": 10,
+          "ads_sv": 10,
+          "labs_sv": null,
+          "kd": null,
+          "cpc": null,
+          "intent": null,
+          "avg_dr": null
+        },
+        {
+          "keyword": "smart tv 55 zoll",
+          "sv": 9900,
+          "ads_sv": null,
+          "labs_sv": 9900,
+          "kd": 0,
+          "cpc": 0.56,
+          "intent": "transactional",
+          "avg_dr": 554
+        }
+      ],
+      "combinedClusterMonthlySearches": 39550,
+      "googleDeSerp": {
+        "hasAiOverview": true,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [
+          "Ist Smart IPTV legal in Deutschland?",
+          "Wie hoch ist die Strafe für illegales IPTV?",
+          "Wie richte ich Smart IPTV ein?",
+          "Warum geht Smart IPTV nicht mehr?"
+        ],
+        "top5Titles": [
+          "#1: Smart IPTV APK-Download für Android - Neueste Version",
+          "#2: Laden Sie Smart IPTV 3.1.4 APK für Android herunter",
+          "#3: IPTV Smart Stream Player für Android - Download",
+          "#4: Smart IPTV Pro APK für Android - Download",
+          "#5: IPTV SMART PLAYER APK-Download für Android"
+        ]
+      }
+    },
+    {
+      "pageNumber": 14,
+      "slug": "/iptv-android-tv-box/",
+      "pageRole": "Android TV, Google TV Streamer & IPTV Set-Top-Boxes Hardware Guide",
+      "focusKeyword": "iptv box",
+      "secondaryKeywords": [
+        "iptv player android",
+        "iptv android tv",
+        "google tv streamer",
+        "magenta tv one",
+        "waipu tv box",
+        "sky stream box test",
+        "alten fernseher internetfähig machen"
+      ],
+      "targetTitle": "Beste IPTV Box & Android TV Player 2026: Google TV, Waipu & Magenta",
+      "targetH1": "IPTV Box & Android TV Guide 2026: Streaming-Boxen & Apps im Test",
+      "serpSource": "iptv box",
+      "focusMetrics": {
+        "keyword": "iptv box",
+        "sv": 1300,
+        "ads_sv": 1300,
+        "labs_sv": 1300,
+        "kd": 5,
+        "cpc": 0.25,
+        "intent": "transactional",
+        "avg_dr": 391
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "iptv player android",
+          "sv": 480,
+          "ads_sv": null,
+          "labs_sv": 480,
+          "kd": 0,
+          "cpc": null,
+          "intent": "transactional",
+          "avg_dr": 657
+        },
+        {
+          "keyword": "iptv android tv",
+          "sv": 90,
+          "ads_sv": 90,
+          "labs_sv": 90,
+          "kd": 0,
+          "cpc": null,
+          "intent": "transactional",
+          "avg_dr": null
+        },
+        {
+          "keyword": "google tv streamer",
+          "sv": 8100,
+          "ads_sv": null,
+          "labs_sv": 8100,
+          "kd": 19,
+          "cpc": 0.38,
+          "intent": "navigational",
+          "avg_dr": 652
+        },
+        {
+          "keyword": "magenta tv one",
+          "sv": 12100,
+          "ads_sv": null,
+          "labs_sv": 12100,
+          "kd": 16,
+          "cpc": 2.03,
+          "intent": "transactional",
+          "avg_dr": 637
+        },
+        {
+          "keyword": "waipu tv box",
+          "sv": 6600,
+          "ads_sv": null,
+          "labs_sv": 6600,
+          "kd": 0,
+          "cpc": 0.17,
+          "intent": "transactional",
+          "avg_dr": 599
+        },
+        {
+          "keyword": "sky stream box test",
+          "sv": 70,
+          "ads_sv": 70,
+          "labs_sv": 70,
+          "kd": 0,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": null
+        },
+        {
+          "keyword": "alten fernseher internetfähig machen",
+          "sv": 90,
+          "ads_sv": 90,
+          "labs_sv": 90,
+          "kd": 0,
+          "cpc": 0.25,
+          "intent": "informational",
+          "avg_dr": 625
+        }
+      ],
+      "combinedClusterMonthlySearches": 28830,
+      "googleDeSerp": {
+        "hasAiOverview": false,
+        "hasFeaturedSnippet": false,
+        "paaQuestions": [],
+        "top5Titles": [
+          "#1: Android TV Box Test & Vergleich 12/2026",
+          "#2: Smart TV Box auch auf Ihrem Fernseher",
+          "#3: IPTV Receiver/ Set-Top-Box - Fernsehempfang.tv",
+          "#4: Die beste IPTV-Box auswählen | Geräte vergleichen"
+        ]
+      }
+    },
+    {
+      "pageNumber": 15,
+      "slug": "/sport-streaming-bundesliga/",
+      "pageRole": "German Sports Streaming Rights & Cost Matrix (Bundesliga, CL, DAZN, WOW, Dyn)",
+      "focusKeyword": "bundesliga streaming",
+      "secondaryKeywords": [
+        "dazn angebot",
+        "wow tv angebote",
+        "dyn sport",
+        "magentasport",
+        "wow live sport angebot",
+        "dazn super sports kosten",
+        "dfb pokal live streamen"
+      ],
+      "targetTitle": "Bundesliga & Sport Streaming 2026/27: DAZN, WOW, Dyn & Kosten-Matrix",
+      "targetH1": "Bundesliga & Live-Sport Streaming 2026/27: Anbieter, Rechte & Preise",
+      "serpSource": null,
+      "focusMetrics": {
+        "keyword": "bundesliga streaming",
+        "sv": 4400,
+        "ads_sv": 4400,
+        "labs_sv": null,
+        "kd": null,
+        "cpc": 2.82,
+        "intent": null,
+        "avg_dr": null
+      },
+      "secondaryMetrics": [
+        {
+          "keyword": "dazn angebot",
+          "sv": 74000,
+          "ads_sv": 74000,
+          "labs_sv": 74000,
+          "kd": 23,
+          "cpc": 0.8,
+          "intent": "commercial",
+          "avg_dr": 495
+        },
+        {
+          "keyword": "wow tv angebote",
+          "sv": 2900,
+          "ads_sv": null,
+          "labs_sv": 2900,
+          "kd": 12,
+          "cpc": 1.93,
+          "intent": "commercial",
+          "avg_dr": 354
+        },
+        {
+          "keyword": "dyn sport",
+          "sv": 12100,
+          "ads_sv": 12100,
+          "labs_sv": 12100,
+          "kd": 24,
+          "cpc": 0.09,
+          "intent": "informational",
+          "avg_dr": 667
+        },
+        {
+          "keyword": "magentasport",
+          "sv": 90500,
+          "ads_sv": 90500,
+          "labs_sv": 90500,
+          "kd": 56,
+          "cpc": 0.33,
+          "intent": "navigational",
+          "avg_dr": 798
+        },
+        {
+          "keyword": "wow live sport angebot",
+          "sv": 320,
+          "ads_sv": 320,
+          "labs_sv": 320,
+          "kd": 34,
+          "cpc": 3.11,
+          "intent": "commercial",
+          "avg_dr": 434
+        },
+        {
+          "keyword": "dazn super sports kosten",
+          "sv": 20,
+          "ads_sv": 20,
+          "labs_sv": 20,
+          "kd": 4,
+          "cpc": null,
+          "intent": "informational",
+          "avg_dr": 524
+        },
+        {
+          "keyword": "dfb pokal live streamen",
+          "sv": 40,
+          "ads_sv": 40,
+          "labs_sv": null,
+          "kd": null,
+          "cpc": null,
+          "intent": null,
+          "avg_dr": null
+        }
+      ],
+      "combinedClusterMonthlySearches": 184280,
+      "googleDeSerp": null
+    }
+  ]
+}
