@@ -9,7 +9,9 @@
     "start": "next start -p 3028",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "seo:check": "node scripts/verify-seo.mjs"
+    "seo:check": "node scripts/verify-seo.mjs",
+    "indexnow": "node scripts/index-now.mjs",
+    "indexnow:dry": "node scripts/index-now.mjs --dry-run"
   },
   "dependencies": {
     "lucide-react": "^0.475.0",

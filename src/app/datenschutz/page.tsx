@@ -3,7 +3,7 @@ import Link from "next/link";
 import { SITE_CONFIG } from "@/data/seo-architecture";
 
 export const metadata: Metadata = {
-  title: "Datenschutzerklärung (DSGVO & TDDDG) | TVKlar.de",
+  title: "Datenschutzerklärung (DSGVO & TDDDG) | GermanyStreamTV",
   description: "Informationen zum Datenschutz gemäß Art. 12–13 DSGVO und § 25 TDDDG.",
   alternates: { canonical: `${SITE_CONFIG.siteUrl}/datenschutz/` },
   robots: { index: false, follow: true },

@@ -4,7 +4,7 @@ import { SITE_CONFIG } from "@/data/seo-architecture";
 import { CONTACT_INFO } from "@/data/contact";
 
 export const metadata: Metadata = {
-  title: "Impressum (§ 5 DDG & § 18 Abs. 2 MStV) | TVKlar.de",
+  title: "Impressum (§ 5 DDG & § 18 Abs. 2 MStV) | GermanyStreamTV",
   description: "Gesetzliche Anbieterkennzeichnung und redaktionelle Verantwortung gemäß § 5 DDG und § 18 Abs. 2 MStV.",
   alternates: { canonical: `${SITE_CONFIG.siteUrl}/impressum/` },
   robots: { index: false, follow: true },

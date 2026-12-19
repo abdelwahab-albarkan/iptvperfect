@@ -51,7 +51,7 @@ export function WhatsAppOrderProvider({ children }: { children: ReactNode }) {
         type="button"
         onClick={() => openWhatsAppModal({ requestKind: "FREE_TEST" })}
         aria-label="WhatsApp Beratung, Gratis-Test oder Abonnement öffnen"
-        className="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 rounded-full border border-emerald-400/50 bg-gradient-to-r from-emerald-500 to-cyanbeam-500 px-4 py-3 text-xs font-extrabold text-obsidian-950 shadow-card transition hover:scale-105 hover:brightness-110 sm:px-5"
+        className="btn-emerald-solid fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 rounded-full border border-emerald-400/50 bg-emerald-600 px-4 py-3 text-xs font-bold text-white shadow-card transition hover:scale-105 hover:bg-emerald-500 sm:px-5"
       >
         <MessageCircle className="h-5 w-5 stroke-[2.4]" />
         <span className="hidden sm:inline">WhatsApp · Free Test &amp; Abo</span>

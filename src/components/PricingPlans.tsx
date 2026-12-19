@@ -30,7 +30,7 @@ export function PricingPlans({
     "@context": "https://schema.org",
     "@type": "Product",
     "@id": `${pageUrl}#abo-plaene`,
-    name: "TVKlar.de Abo-Pläne (3, 6 und 12 Monate · 1–4 Accounts)",
+    name: "GermanyStreamTV Abo-Pläne (3, 6 und 12 Monate · 1–4 Accounts)",
     description:
       "Abo-Pläne mit 3, 6 oder 12 Monaten Laufzeit für 1, 2, 3 oder 4 Accounts. Alle Preise in US-Dollar ($39.99 bis $179.99).",
     image: `${SITE_CONFIG.siteUrl}/og/iptv-kaufen-laptop-vergleich.jpg`,
@@ -64,8 +64,8 @@ export function PricingPlans({
         />
       )}
       <div className="max-w-3xl space-y-2">
-        <p className="text-xs font-bold uppercase tracking-[0.16em] text-cyanbeam-400">
-          Eigene Angebote · Preise in USD ($39.99 – $179.99)
+        <p className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-600 dark:text-emerald-400">
+          GermanyStreamTV Pläne · Preise in USD ($39.99 – $179.99)
         </p>
         <h2 className="font-display text-2xl font-extrabold text-white sm:text-3xl">{heading}</h2>
         <p className="text-sm leading-relaxed text-slate-300">{intro}</p>

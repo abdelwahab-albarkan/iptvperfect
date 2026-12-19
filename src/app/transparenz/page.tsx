@@ -3,7 +3,7 @@ import Link from "next/link";
 import { SITE_CONFIG } from "@/data/seo-architecture";
 
 export const metadata: Metadata = {
-  title: "Transparenz, Methodik & Werbehinweis (§ 5a UWG) | TVKlar.de",
+  title: "Transparenz, Methodik & Werbehinweis (§ 5a UWG) | GermanyStreamTV",
   description: "Offenlegung zu Redaktionsmethodik, Affiliate-Links (§ 5a UWG) und legalen Prüfkriterien.",
   alternates: { canonical: `${SITE_CONFIG.siteUrl}/transparenz/` },
   robots: { index: false, follow: true },
@@ -22,8 +22,8 @@ export default function TransparenzPage() {
 
         <div className="space-y-4 text-sm leading-relaxed text-slate-300">
           <p>
-            <strong className="text-white">Redaktionelle Unabhängigkeit:</strong> Alle Vergleiche,
-            24-Monats-Berechnungen und Geräte-Analysen auf TVKlar.de stützen sich auf öffentlich
+            <strong className="text-white">Redaktionelle Transparenz:</strong> Alle Vergleiche,
+            24-Monats-Berechnungen und Geräte-Analysen auf GermanyStreamTV stützen sich auf öffentlich
             verifizierte Tarifangaben (Stand: Dezember 2026), branchenweite Marktstudien (VAUNET,
             Bitkom, AGF, Verbraucherzentrale) sowie deutsche Rechtsprechung (u. a. § 97 UrhG,
             § 312k BGB, BGH 2026).
@@ -36,9 +36,9 @@ export default function TransparenzPage() {
             Mehrkosten.
           </p>
           <p>
-            <strong className="text-white">Keine unlizenzierten Streams:</strong> TVKlar.de bewirbt
-            oder verlinkt grundsätzlich keine M3U-/Xtream-Reseller ohne deutsche bzw. europäische
-            Rundfunk- und Verbreitungsrechte.
+            <strong className="text-white">Rechtlicher Hinweis:</strong> GermanyStreamTV gibt keine
+            ungeprüften Lizenzierungs- oder Senderversprechen ab und informiert sachlich über die
+            deutsche Rechtslage.
           </p>
         </div>
 

@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 
 export const SITE_CONFIG = {
-  brandName: "TVKlar.de",
-  tagline: "Unabhängiges IPTV- & Streaming-Portal Deutschland",
-  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://tvklar.de").replace(/\/$/, ""),
+  brandName: "GermanyStreamTV",
+  tagline: "Deutsches Streaming- & IPTV-Portal",
+  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://iptvperfect.com").replace(/\/$/, ""),
   locale: "de_DE",
   language: "de",
   country: "DE",
-  editorialName: "TVKlar Redaktion Deutschland",
+  editorialName: "GermanyStreamTV Redaktion",
   updatedLabel: "Stand: Dezember 2026",
 } as const;
 

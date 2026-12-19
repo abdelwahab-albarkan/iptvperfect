@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
+import { Inter, JetBrains_Mono, Manrope } from "next/font/google";
 import { SITE_CONFIG } from "@/data/seo-architecture";
 import { CONTACT_INFO } from "@/data/contact";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -13,7 +13,7 @@ const inter = Inter({
   display: "swap",
 });
 
-const plusJakarta = Plus_Jakarta_Sans({
+const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-display",
   display: "swap",
@@ -28,11 +28,11 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
   title: {
-    default: "IPTV Deutschland 2026: Legale Anbieter, Kosten & Vergleich | TVKlar.de",
+    default: "IPTV Deutschland 2026: Anbieter, Tarife & Vergleich | GermanyStreamTV",
     template: "%s",
   },
   description:
-    "Unabhängiges deutsches IPTV- & TV-Streaming-Portal: Legale Anbieter, 24-Monats-Kostenrechner, Geräte-Ratgeber und Rechts-Check (§ 97 UrhG).",
+    "GermanyStreamTV: Deutsches IPTV- & TV-Streaming-Portal mit Anbieter-Vergleich, 3/6/12-Monats-Plänen, Geräte-Ratgebern und direktem Support.",
   alternates: {
     canonical: `${SITE_CONFIG.siteUrl}/`,
   },
@@ -40,6 +40,8 @@ export const metadata: Metadata = {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
   },
 };
+
+const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('gstv-theme');if(t==='light'){document.documentElement.classList.remove('dark');document.documentElement.classList.add('light');document.documentElement.style.colorScheme='light';}else{document.documentElement.classList.add('dark');document.documentElement.classList.remove('light');document.documentElement.style.colorScheme='dark';}}catch(e){}})();`;
 
 export default function RootLayout({
   children,
@@ -83,9 +85,13 @@ export default function RootLayout({
   return (
     <html
       lang="de"
-      className={`dark ${inter.variable} ${plusJakarta.variable} ${jetbrainsMono.variable}`}
+      suppressHydrationWarning
+      className={`dark ${inter.variable} ${manrope.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="min-h-screen bg-obsidian-950 font-sans text-slate-100 antialiased">
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+      </head>
+      <body className="min-h-screen bg-obsidian-950 font-sans text-[var(--text-primary)] antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteGraph) }}

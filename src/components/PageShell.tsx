@@ -4,6 +4,7 @@ import { buildPageJsonLd } from "@/lib/seo/schema";
 import { PageHero } from "@/components/PageHero";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { RelatedPagesGrid } from "@/components/RelatedPagesGrid";
+import { CtaBanner } from "@/components/CtaBanner";
 
 interface PageShellProps {
   page: SeoPageConfig;
@@ -44,6 +45,9 @@ export function PageShell({
       </div>
 
       <FaqAccordion faqs={page.faqs} />
+      <div className="mx-auto max-w-7xl px-4 pb-14 sm:px-6 lg:px-8">
+        <CtaBanner />
+      </div>
       <RelatedPagesGrid slugs={page.relatedSlugs} />
     </article>
   );

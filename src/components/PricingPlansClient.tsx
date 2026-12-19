@@ -34,8 +34,8 @@ export function PricingPlansClient() {
               onClick={() => setMonths(m)}
               className={`rounded-xl px-4 py-2 text-xs font-bold transition ${
                 months === m
-                  ? "bg-gradient-to-r from-electric-600 to-cyanbeam-500 text-white shadow-glow"
-                  : "text-slate-300 hover:text-white"
+                  ? "btn-emerald-solid bg-emerald-600 text-white shadow-glow"
+                  : "text-[#94A3B8] hover:text-[#F8FAFC]"
               }`}
             >
               {m} Monate{m === 12 ? " · bester Monatspreis" : ""}
@@ -46,9 +46,9 @@ export function PricingPlansClient() {
         <button
           type="button"
           onClick={() => openWhatsAppModal({ requestKind: "FREE_TEST" })}
-          className="inline-flex items-center justify-center gap-2 rounded-xl border border-emerald-400/45 bg-emerald-500/15 px-4 py-2.5 text-xs font-bold text-emerald-200 transition hover:bg-emerald-500/25"
+          className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#16A34A]/50 bg-[#16A34A]/15 px-4 py-2.5 text-xs font-bold text-[#F8FAFC] transition hover:bg-[#16A34A]/25"
         >
-          <Sparkles className="h-3.5 w-3.5 text-emerald-400" />
+          <Sparkles className="h-3.5 w-3.5 text-[#16A34A]" />
           Kostenloser Free Test per WhatsApp
         </button>
       </div>
@@ -60,7 +60,11 @@ export function PricingPlansClient() {
           return (
             <div
               key={`${plan.months}-${plan.accounts}`}
-              className="glass-panel flex flex-col justify-between rounded-3xl p-6"
+              className={`flex flex-col justify-between rounded-3xl border p-6 transition ${
+                plan.accounts === 2
+                  ? "border-emerald-500/50 bg-[#172033] shadow-blueglow"
+                  : "border-white/[0.08] bg-[#111827] hover:border-emerald-500/35"
+              }`}
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
@@ -105,7 +109,11 @@ export function PricingPlansClient() {
                     accounts: plan.accounts,
                   })
                 }
-                className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-500 to-cyanbeam-500 px-4 py-3 text-xs font-extrabold text-obsidian-950 shadow-glow transition hover:brightness-110"
+                className={`mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-xs font-bold transition ${
+                  plan.accounts === 2
+                    ? "btn-emerald-solid bg-emerald-600 text-white shadow-glow hover:bg-emerald-500"
+                    : "border border-emerald-500/35 bg-[#0D1320] text-[#F8FAFC] hover:bg-emerald-600 hover:text-white"
+                }`}
               >
                 <MessageCircle className="h-3.5 w-3.5 stroke-[2.4]" />
                 {accountLabel(plan.accounts)} per WhatsApp

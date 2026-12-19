@@ -6,11 +6,11 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${SITE_CONFIG.brandName} — ${SITE_CONFIG.tagline}`,
     short_name: SITE_CONFIG.brandName,
     description:
-      "Unabhängiges deutsches IPTV- & TV-Streaming-Portal: Anbieter-Vergleich, Abo-Pläne, 24-Monats-Kostenrechner & Rechts-Check.",
+      "GermanyStreamTV: Deutsches IPTV- & Streaming-Portal mit Anbieter-Vergleich, 3/6/12-Monats-Plänen, Geräte-Ratgebern und WhatsApp-Support.",
     start_url: "/",
     display: "standalone",
-    background_color: "#04070F",
-    theme_color: "#06B6D4",
+    background_color: "#070B0D",
+    theme_color: "#10B981",
     lang: "de-DE",
     icons: [
       {

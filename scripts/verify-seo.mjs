@@ -107,6 +107,8 @@ for (const rel of [
   "src/data/contact.ts",
   "src/components/WhatsAppOrderForm.tsx",
   "src/components/WhatsAppOrderProvider.tsx",
+  "public/iptvperfect-indexnow-2026-key.txt",
+  "scripts/index-now.mjs",
 ]) {
   if (!fs.existsSync(path.join(root, rel))) errors.push(`Missing SEO/compliance file: ${rel}`);
 }
@@ -114,6 +116,24 @@ for (const rel of [
 const contactSrc = fs.readFileSync(path.join(root, "src", "data", "contact.ts"), "utf8");
 if (!contactSrc.includes("support@streamb4.com")) errors.push("Missing support@streamb4.com in contact.ts");
 if (!contactSrc.includes("212625218443")) errors.push("Missing +212625218443 in contact.ts");
+
+// 5. Verify production domain configuration (https://iptvperfect.com) & zero old-domain/localhost leaks in src/
+if (!archSrc.includes('"https://iptvperfect.com"')) {
+  errors.push("Expected SITE_CONFIG.siteUrl default https://iptvperfect.com in seo-architecture.ts");
+}
+function scanDir(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      scanDir(full);
+    } else if (/\.(ts|tsx|css|mjs)$/.test(entry.name)) {
+      const text = fs.readFileSync(full, "utf8");
+      if (/tvklar\.de/i.test(text)) errors.push(`Old domain tvklar.de found in ${path.relative(root, full)}`);
+      if (/localhost/i.test(text)) errors.push(`Localhost reference found in ${path.relative(root, full)}`);
+    }
+  }
+}
+scanDir(path.join(root, "src"));
 
 if (errors.length > 0) {
   console.error("TECHNICAL SEO AUDIT FAILED:\n - " + errors.join("\n - "));
